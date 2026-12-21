@@ -1,0 +1,37 @@
+# MountPoint 1.2.3 for Homebrew
+
+[Русский](README.ru.md) | [MountPoint source](https://github.com/NeverStock/MountPoint) | [Homebrew](https://brew.sh/) | [Command Line Tools](https://developer.apple.com/documentation/xcode/installing-the-command-line-tools)
+
+MountPoint connects NTFS, ext2/3/4, Btrfs, XFS and ZFS volumes to Finder. This beta targets **Apple silicon and macOS 26 or newer**. NTFS uses FUSE-T and FSKit. Other formats run in a small Linux VM on demand and have experimental write support. Test with backed-up media. Start in manual mode.
+
+## Install
+
+Use a regular account on a test Mac with the standard Apple silicon Homebrew installation in `/opt/homebrew`. Install Apple's Command Line Tools using `xcode-select --install` if needed. Use a recent Homebrew version. You need internet access and several GB of temporary space. Neither an Apple Developer subscription nor a pre-existing macFUSE installation is required.
+
+Review the [formula](Formula/mountpoint.rb) and [source archive](Source/MountPoint-1.2.3-source.zip) first. The tap contains source, with no prebuilt MountPoint packages. Check that the repository and owner are the ones you intended to use.
+
+```sh
+brew tap NeverStock/mountpoint
+brew install NeverStock/mountpoint/mountpoint
+brew test NeverStock/mountpoint/mountpoint
+mountpoint-setup install
+```
+
+If Homebrew requires trust, review the downloaded tap and approve just this formula with `brew trust --formula NeverStock/mountpoint/mountpoint`. Retry the install line. Never run Homebrew as root.
+
+Homebrew downloads the pinned dependencies and compiles MountPoint locally. The last command verifies both packages and opens Apple's Installer. Review the terms and approve installation while signed into the intended account. The software installs the application, the drive access helper for this account and the compatible FUSE-T app if missing. Installer completion is a separate step. No Developer ID signature or Apple notarization is provided for the locally built packages. Keep system protection enabled.
+
+1. Open MountPoint in Applications. Enable **fuse-t** in File System Extensions and click **Check again**.
+2. If prompted, confirm the prefilled folder `s` inside `6DY7Z4SVDZ.org.fuset.fskit-srv`. Leave other folders untouched.
+3. Choose manual approval or register the drive service. Background activity requires separate approval. The service may require Full Disk Access, which is a broad privilege. The main app does not need this permission.
+4. Back up any test volume before writing. Close all files and eject the volume in Finder before disconnecting.
+
+## Verify, update or remove
+
+- `mountpoint-setup verify` checks the locally generated packages. `mountpoint-setup path` prints the installer and matching uninstaller paths. Save both together outside the Cellar before changing versions.
+- Before an update, eject drives and choose **Prepare for update** in the MountPoint menu. Then use `brew update`, `brew upgrade NeverStock/mountpoint/mountpoint` and `mountpoint-setup install`. Reopen MountPoint to check approvals. Older development copies in ~/Applications require a separate migration.
+- To remove, eject drives, choose **Prepare for removal**, run `mountpoint-setup remove` and finish the macOS removal process. Only then run `brew uninstall NeverStock/mountpoint/mountpoint`. Optionally run `brew untap NeverStock/mountpoint`. Homebrew manages the build and packages. Only the matching removal package removes the system app and helper. The shared FUSE-T component and user settings remain.
+
+## Licensing
+
+MountPoint is licensed under [GPL-2.0-or-later](LICENSE). See THIRD_PARTY.md in the source archive and review the [FUSE-T terms](https://github.com/macos-fuse-t/fuse-t/blob/main/License.txt). Commercial use of FUSE-T requires separate authorization. Review redistribution and corresponding-source requirements before sharing built packages.
