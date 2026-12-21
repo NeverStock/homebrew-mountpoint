@@ -4,7 +4,7 @@ class Mountpoint < Formula
   homepage "https://github.com/NeverStock/homebrew-mountpoint"
   url "file://#{File.expand_path("../Source/MountPoint-1.2.3-source.zip", __dir__)}"
   version "1.2.3"
-  sha256 "1974591b122bc3f8ec5b1f7e3cb6fe443b273139b7cbab6e7ed712ccf5e6dc2c"
+  sha256 "684931a13e86b875038147641af07bf3483af19d63d8780599847d5bc535260c"
   license "GPL-2.0-or-later"
 
   depends_on arch: :arm64

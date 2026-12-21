@@ -1,6 +1,6 @@
 # MountPoint 1.2.3 for Homebrew
 
-[Русский](README.ru.md) | [MountPoint source](https://github.com/NeverStock/MountPoint) | [Homebrew](https://brew.sh/) | [Command Line Tools](https://developer.apple.com/documentation/xcode/installing-the-command-line-tools)
+[MountPoint source](https://github.com/NeverStock/MountPoint) | [Homebrew](https://brew.sh/) | [Command Line Tools](https://developer.apple.com/documentation/xcode/installing-the-command-line-tools)
 
 MountPoint connects NTFS, ext2/3/4, Btrfs, XFS and ZFS volumes to Finder. This beta targets **Apple silicon and macOS 26 or newer**. NTFS uses FUSE-T and FSKit. Other formats run in a small Linux VM on demand and have experimental write support. Test with backed-up media. Start in manual mode.
 
