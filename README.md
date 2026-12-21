@@ -2,13 +2,13 @@
 
 [MountPoint source](https://github.com/NeverStock/MountPoint) | [Homebrew](https://brew.sh/) | [Command Line Tools](https://developer.apple.com/documentation/xcode/installing-the-command-line-tools)
 
-MountPoint connects NTFS, ext2/3/4, Btrfs, XFS and ZFS volumes to Finder. This beta targets **Apple silicon and macOS 26 or newer**. NTFS uses FUSE-T and FSKit. Other formats run in a small Linux VM on demand and have experimental write support. Test with backed-up media. Start in manual mode.
+MountPoint connects NTFS, ext2/3/4, Btrfs, XFS and ZFS volumes to Finder. MountPoint requires **Apple silicon and macOS 26 or newer**. NTFS uses FUSE-T and FSKit. Other formats run in a small Linux VM on demand and have experimental write support. Test with backed-up media. Start in manual mode.
 
 ## Install
 
 Use a regular account on a test Mac with the standard Apple silicon Homebrew installation in `/opt/homebrew`. Install Apple's Command Line Tools using `xcode-select --install` if needed. Use a recent Homebrew version. You need internet access and several GB of temporary space. Neither an Apple Developer subscription nor a pre-existing macFUSE installation is required.
 
-Review the [formula](Formula/mountpoint.rb) and [source archive](Source/MountPoint-1.2.3-source.zip) first. The tap contains source, with no prebuilt MountPoint packages. Check that the repository and owner are the ones you intended to use.
+Review the [formula](Formula/mountpoint.rb) and [release](https://github.com/NeverStock/MountPoint/releases/tag/v1.2.3) first. Homebrew downloads [MountPoint-1.2.3-source.zip](https://github.com/NeverStock/MountPoint/releases/download/v1.2.3/MountPoint-1.2.3-source.zip) from GitHub Releases and verifies its SHA-256 against the value in the formula before building. The tap contains only the formula, this guide and the license.
 
 ```sh
 brew tap NeverStock/mountpoint
