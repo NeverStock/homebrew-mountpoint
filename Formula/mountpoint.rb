@@ -2,9 +2,9 @@
 class Mountpoint < Formula
   desc "Build the native MountPoint filesystem app and its macOS installers"
   homepage "https://github.com/NeverStock/homebrew-mountpoint"
-  url "https://github.com/NeverStock/MountPoint/releases/download/v1.2.4/MountPoint-1.2.4-source.zip"
-  version "1.2.4"
-  sha256 "6c76bc5bf09bffda28e7b1165414799e0da2569da7ce8f2238a6baae078edab6"
+  url "https://github.com/NeverStock/MountPoint/releases/download/v1.3.0/MountPoint-1.3.0-source.zip"
+  version "1.3.0"
+  sha256 "43fa29af502e9dec6e479ad0cfaacfd9aa0c64177868269b9561792f05f18fbf"
   license "GPL-2.0-or-later"
 
   depends_on arch: :arm64
@@ -31,8 +31,8 @@ class Mountpoint < Formula
   end
 
   resource "alpine-02" do
-    url "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/aarch64/busybox-static-1.38.0-r9.apk", using: :nounzip
-    sha256 "f8bb13c6250b78d96be79ec5447fda1ef732513ea6ff6ce1a4a2d0938372e8bc"
+    url "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/aarch64/busybox-static-1.38.0-r13.apk", using: :nounzip
+    sha256 "7b67f19e3bda637873475a1e7073c6f5e380ec34e12065865c58b9e308afdbcb"
   end
 
   resource "alpine-03" do
@@ -46,8 +46,8 @@ class Mountpoint < Formula
   end
 
   resource "alpine-05" do
-    url "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/aarch64/eudev-libs-3.2.15-r0.apk", using: :nounzip
-    sha256 "1dd68ce7699df3b60fe65f756ddef50433ae17da88dcd41c793b4836439d1218"
+    url "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/aarch64/eudev-libs-3.2.15-r1.apk", using: :nounzip
+    sha256 "db268daadcd30475e68d51360d1a77be58148eecbcf40fd698cbc2eac385061c"
   end
 
   resource "alpine-06" do
@@ -61,8 +61,8 @@ class Mountpoint < Formula
   end
 
   resource "alpine-08" do
-    url "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/aarch64/krb5-libs-1.22.4-r0.apk", using: :nounzip
-    sha256 "65c2a97d0da2db4e429127b634a99e7b2c5145d8cbb6f5fc62ba0e4288bcf799"
+    url "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/aarch64/krb5-libs-1.22.5-r0.apk", using: :nounzip
+    sha256 "cd05d0c7b30814471f604e57a1beeec1a15a6021e078e670d30aef75550b340f"
   end
 
   resource "alpine-09" do
@@ -111,8 +111,8 @@ class Mountpoint < Formula
   end
 
   resource "alpine-18" do
-    url "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/aarch64/linux-virt-7.3.9-r0.apk", using: :nounzip
-    sha256 "252f96d434c05945501f4b55ede97b0160030dbd8ce9f177bfb5cf4fb1d2b8a5"
+    url "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/aarch64/linux-virt-7.3.11-r0.apk", using: :nounzip
+    sha256 "4562d3208109d16b778cc01842be2c3372d4b7a9d57c34b410e130fd27ac74ee"
   end
 
   resource "alpine-19" do
@@ -146,8 +146,8 @@ class Mountpoint < Formula
   end
 
   resource "alpine-25" do
-    url "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/aarch64/zfs-virt-7.3.9-r0.apk", using: :nounzip
-    sha256 "7ee37d7ee08ba57fe3a3bd564358d1377188605df5905c221cbc9d7d47046e1b"
+    url "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/aarch64/zfs-virt-7.3.11-r0.apk", using: :nounzip
+    sha256 "811b3392da6e942c67ded1510e274e7840996d2f29550dd62d5d30592a060d22"
   end
 
   resource "alpine-26" do

@@ -1,4 +1,4 @@
-# MountPoint 1.2.4 for Homebrew
+# MountPoint 1.3.0 for Homebrew
 
 [MountPoint source](https://github.com/NeverStock/MountPoint) | [Homebrew](https://brew.sh/) | [Command Line Tools](https://developer.apple.com/documentation/xcode/installing-the-command-line-tools)
 
@@ -8,7 +8,7 @@ MountPoint connects NTFS, ext2/3/4, Btrfs, XFS and ZFS volumes to Finder. MountP
 
 Use a regular account on a test Mac with the standard Apple silicon Homebrew installation in `/opt/homebrew`. Install Apple's Command Line Tools using `xcode-select --install` if needed. Use a recent Homebrew version. You need internet access and several GB of temporary space. Neither an Apple Developer subscription nor a pre-existing macFUSE installation is required.
 
-Review the [formula](Formula/mountpoint.rb) and [release](https://github.com/NeverStock/MountPoint/releases/tag/v1.2.4) first. Homebrew downloads [MountPoint-1.2.4-source.zip](https://github.com/NeverStock/MountPoint/releases/download/v1.2.4/MountPoint-1.2.4-source.zip) from GitHub Releases and verifies its SHA-256 against the value in the formula before building. The tap contains only the formula, this guide and the license.
+Review the [formula](Formula/mountpoint.rb) and [release](https://github.com/NeverStock/MountPoint/releases/tag/v1.3.0) first. Homebrew downloads [MountPoint-1.3.0-source.zip](https://github.com/NeverStock/MountPoint/releases/download/v1.3.0/MountPoint-1.3.0-source.zip) from GitHub Releases and verifies its SHA-256 against the value in the formula before building. The tap contains only the formula, this guide and the license.
 
 ```sh
 brew tap NeverStock/mountpoint
@@ -27,6 +27,8 @@ Homebrew downloads the pinned dependencies and compiles MountPoint locally. The 
 4. Back up any test volume before writing. Close all files and eject the volume in Finder before disconnecting.
 
 ## Verify, update or remove
+
+From version 1.3.0, click the version number in MountPoint to check GitHub for updates. Eject your drive before choosing **Update with Homebrew**. The app builds and tests the formula, then asks before quitting and opening macOS Installer. You can also update manually.
 
 - `mountpoint-setup verify` checks the locally generated packages. `mountpoint-setup path` prints the installer and matching uninstaller paths. Save both together outside the Cellar before changing versions.
 - Before an update, eject drives and choose **Prepare for update** in the MountPoint menu. Then use `brew update`, `brew upgrade NeverStock/mountpoint/mountpoint` and `mountpoint-setup install`. Reopen MountPoint to check approvals. Older development copies in ~/Applications require a separate migration.
