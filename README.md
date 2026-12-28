@@ -1,14 +1,16 @@
-# MountPoint 1.3.0 for Homebrew
+# MountPoint 1.4.0 for Homebrew
 
 [MountPoint source](https://github.com/NeverStock/MountPoint) | [Homebrew](https://brew.sh/) | [Command Line Tools](https://developer.apple.com/documentation/xcode/installing-the-command-line-tools)
 
 MountPoint connects NTFS, ext2/3/4, Btrfs, XFS and ZFS volumes to Finder. MountPoint requires **Apple silicon and macOS 26 or newer**. NTFS uses FUSE-T and FSKit. Other formats run in a small Linux VM on demand and have experimental write support. Test with backed-up media. Start in manual mode.
 
+MountPoint also shows unavailable volumes and can format eligible drives as exFAT, FAT32, Mac OS Extended (Journaled), NTFS or ext4. **Formatting erases the entire drive.** Read the [formatting instructions](https://github.com/NeverStock/MountPoint/blob/v1.4.0/docs/1.4.0.md#format-a-drive) and back up your files first.
+
 ## Install
 
 Use a regular account on a test Mac with the standard Apple silicon Homebrew installation in `/opt/homebrew`. Install Apple's Command Line Tools using `xcode-select --install` if needed. Use a recent Homebrew version. You need internet access and several GB of temporary space. Neither an Apple Developer subscription nor a pre-existing macFUSE installation is required.
 
-Review the [formula](Formula/mountpoint.rb) and [release](https://github.com/NeverStock/MountPoint/releases/tag/v1.3.0) first. Homebrew downloads [MountPoint-1.3.0-source.zip](https://github.com/NeverStock/MountPoint/releases/download/v1.3.0/MountPoint-1.3.0-source.zip) from GitHub Releases and verifies its SHA-256 against the value in the formula before building. The tap contains only the formula, this guide and the license.
+Review the [formula](Formula/mountpoint.rb) and [release](https://github.com/NeverStock/MountPoint/releases/tag/v1.4.0) first. Homebrew downloads [MountPoint-1.4.0-source.zip](https://github.com/NeverStock/MountPoint/releases/download/v1.4.0/MountPoint-1.4.0-source.zip) from GitHub Releases and verifies its SHA-256 against the value in the formula before building. The tap contains only the formula, this guide and the license.
 
 ```sh
 brew tap NeverStock/mountpoint

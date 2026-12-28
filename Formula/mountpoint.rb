@@ -2,9 +2,9 @@
 class Mountpoint < Formula
   desc "Build the native MountPoint filesystem app and its macOS installers"
   homepage "https://github.com/NeverStock/homebrew-mountpoint"
-  url "https://github.com/NeverStock/MountPoint/releases/download/v1.3.0/MountPoint-1.3.0-source.zip"
-  version "1.3.0"
-  sha256 "43fa29af502e9dec6e479ad0cfaacfd9aa0c64177868269b9561792f05f18fbf"
+  url "https://github.com/NeverStock/MountPoint/releases/download/v1.4.0/MountPoint-1.4.0-source.zip"
+  version "1.4.0"
+  sha256 "88593407a59548d741cd60097f419f7ad36447fde3bbd08276b7dc268697344a"
   license "GPL-2.0-or-later"
 
   depends_on arch: :arm64
